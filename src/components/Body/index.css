@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.body {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.left-navbar,
+.right-navbar,
+.content {
+  padding: 10px;
+  background-color: #f1f5f9;
+  border-radius: 4px;
+}
+
+.left-navbar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.left-navbar li {
+  margin: 5px 0;
+}
